@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vaishnavi Sapkal - Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/c016e6d739.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="left" style="margin-top: 3px">
+          <img src="logo1.png" alt="logo" />
+        </div>
+
+        <div class="right">
+          <ul>
+            <li><a href="/#home">Home</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#skills">Skills</a></li>
+            <li><a href="/#experience">Experience</a></li>
+            <li><a href="/#projects">Projects</a></li>
+            <li><a href="/#contact_me">Contact Me</a></li>
+          </ul>
+        </div>
+        <button
+          class="hamburger"
+          onclick="document.querySelector('nav ul').classList.toggle('open')"
+          style="background-color: rgb(46, 21, 61)"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="firstSection" id="home">
+        <div class="leftSection">
+          <p class="purple"><b>Hello, I'm</b></p>
+          <h3>Vaishnavi Sapkal</h3>
+
+          <div class="mainPassion">
+            And passionate <span id="element"></span>
+          </div>
+
+          <p style="padding-top: 10px">
+            This space reflects my work and curiosity in technology.
+          </p>
+          <p>Take your time and explore what I've been building.</p>
+
+          <div class="herobutton">
+            <!-- ← now has display:flex in CSS -->
+            <a href="https://github.com/Vaishnavi-sapkal" class="btn-s">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a
+              href="https://linkedin.com/in/Vaishnavi-sapkal-5bb3122a2"
+              class="btn-s"
+            >
+              <i class="fa-brands fa-linkedin"></i> Linked In
+            </a>
+          </div>
+
+          <div class="icons">
+            <a href="https://wa.me/7385961422">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://t.me/Vaishnavi0202">
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://instagram.com/vaish_sapkal_02">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="rightSection">
+          <img src="img1.png" alt="Developer Illustration" />
+        </div>
+      </section>
+      <hr />
+
+      <section class="secondSection" id="about">
+        <h1 class="purple">About Me</h1>
+        <br />
+        <p style="text-align: justify">
+          Information Technology student with skills in full-stack development
+          and data analysis. Experienced in building real-world applications
+          using MERN stack and passionate about solving problems through
+          technology. Proficient in programming languages such as Java, Python,
+          and C++, with a strong foundation in database management and system
+          design. Always eager to learn new technologies, take on challenges,
+          and contribute to innovative and impactful projects.
+        </p>
+      </section>
+      <br />
+      <section class="secondSection">
+        <h1 class="purple" style="text-align: start">Certificates</h1>
+        <div class="certificate-div">
+          <div class="certificate-card">
+            <p class="certificate-name">Mern Stack</p>
+            <p class="certificate-by">By Apna College</p>
+            2025
+          </div>
+
+          <div class="certificate-card">
+            <p class="certificate-name">DSA in Java</p>
+            <p class="certificate-by">By Apna College</p>
+            2025
+          </div>
+
+          <div class="certificate-card">
+            <p class="certificate-name">Python for data science</p>
+            <p class="certificate-by">By NPTEL</p>
+            2025
+          </div>
+          <div class="certificate-card">
+            <p class="certificate-name">SQL (Intemediate)</p>
+            <p class="certificate-by">By HackerRank</p>
+            2025
+          </div>
+        </div>
+        <a href="https://linkedin.com/in/Vaishnavi-sapkal-5bb3122a2"
+          >See More On My LinkedIn Profile</a
+        >
+      </section>
+      <hr />
+      <!-- <section class="thirdSection">
+        <h1 class="purple" style="text-align: start">work Experience</h1>
+        <span class="textgray">not till have but it will be sooner</span>
+      </section> -->
+
+      <!-- <hr /> -->
+
+      <section class="fourthSection" id="skills">
+        <h1 style="color: rgb(174, 84, 226)">Skills</h1>
+        <!-- <div class="skills"> -->
+        <div class="skills-grid">
+          <div class="skill-card">
+            <p class="skill-category">Languages</p>
+            <p class="skill-name">Programming</p>
+            <div class="skill-tags">
+              <span class="tag">C++</span>
+              <span class="tag">C</span>
+              <span class="tag">Java</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <p class="skill-category">Frontend</p>
+            <p class="skill-name">UI Development</p>
+            <div class="skill-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React.js</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">EJS</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <p class="skill-category">Backend</p>
+            <p class="skill-name">Server Side</p>
+            <div class="skill-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <p class="skill-category">Databases</p>
+            <p class="skill-name">Data Storage</p>
+            <div class="skill-tags">
+              <span class="tag">MongoDB</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <p class="skill-category">Tools</p>
+            <p class="skill-name">Dev Workflow</p>
+            <div class="skill-tags">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Power BI</span>
+            </div>
+          </div>
+        </div>
+        <!-- </div> -->
+      </section>
+      <hr />
+
+      <section class="fifthSection" id="projects" style="text-align: start">
+        <h1 style="color: rgb(174, 84, 226)">projects</h1>
+        <div class="project-grid">
+          <div class="project-card">
+            <img src="wanderlust.png" alt="wanderlust" />
+            <div class="project-info">
+              <p class="project-title">
+                Wanderlust - Travel stay booking web app
+              </p>
+              <p class="project-desc" style="text-align: justify">
+                A full-stack web application for exploring and booking travel
+                stays, view details and book listings.
+              </p>
+              <a
+                href="https://github.com/Vaishnavi-sapkal/wanderlust-project"
+                class="project-btn"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="medidrop.png" alt="medidrop" />
+            <div class="project-info">
+              <p class="project-title">MediDrop - medicine donation app</p>
+              <p class="project-desc" style="text-align: justify">
+                A full-stack MERN web application that connects medicine donors
+                with people in need — reducing medicine waste.
+              </p>
+              <a
+                href="https://github.com/Vaishnavi-sapkal/MediDrop"
+                class="project-btn"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="dashboard.png" alt="dashboard" />
+            <div class="project-info">
+              <p class="project-title">Mobile Sales Analysis</p>
+              <p class="project-desc" style="text-align: justify">
+                Mobile Sales Dashboard built using Power BI, designed to analyze
+                brand performance, customer demographics and sales patterns.
+              </p>
+              <a
+                href="https://github.com/Vaishnavi-sapkal/PowerBI-MobileSalesData_Dashboard"
+                class="project-btn"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer id="contact_me">
+        <h1 style="color: rgb(174, 84, 226)">Contact Me</h1>
+        <p>
+          I’m always open to new opportunities and meaningful collaborations.
+        </p>
+        <div class="box" style="margin: 4px">
+          <a href="https://github.com/Vaishnavi-sapkal" class="btn-s"
+            ><i class="fa-brands fa-github"></i> GitHub</a
+          >
+          <a
+            href="https://linkedin.com/in/Vaishnavi-sapkal-5bb3122a2"
+            class="btn-s"
+            ><i class="fa-brands fa-linkedin"></i> Linked In</a
+          >
+        </div>
+      </footer>
+    </main>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["AI/ML Engineer", "data analytics", "web developer"],
+        typeSpeed: 50,
+      });
+    </script>
+  </body>
+</html>
